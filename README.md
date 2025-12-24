@@ -1,9 +1,9 @@
 # 📦 Streamlit App Starter Kit 
 ```
-⬆️ (Replace above with your app's name)
+⬆️ (BIOMEDICAL_APP: PATIENT INTAKE & DOCTOR DASHBOARD)
 ```
 
-Description of the app ...
+This app allows hte patient to enter her baisc details an dthe doctor can preserve the patient preliminary details in a dashboard . This wil lsave hte doctor's time  in asking basic questions to the patient when she visits his clinic.
 
 ## Demo App
 
@@ -15,11 +15,8 @@ Description of the app ...
 
 ## Section Heading
 
-This is filler text, please replace this with text for this section.
+This is filler text, please replace this with text for this sectio
 
 ## Further Reading
 
-This is filler text, please replace this with a explanatory text about further relevant resources for this repo
-- Resource 1
-- Resource 2
-- Resource 3
+
